@@ -1,0 +1,16 @@
+Fluxer 2.0.3 (GPL-3.0-only). Source files in resources/app. Build installer with NSIS 3.11, Windows x64 payload. Modified rules.cjs integrates MediaGo URL matching, Cat Catch response header parser and Stream Grabber playlist detection. Independent binaries run as separate processes. FFmpeg LGPL shared build.
+
+https://github.com/mediago-dev/mediago/tree/d92bbc59e0a82f5dab44cd555817121b01d81ba7
+https://github.com/xifangczy/cat-catch/tree/33b21ba98995d01602cd289f082754fa00ccf042
+https://github.com/Zephyr-Wing/stream-grabber/tree/de36522a041649086d13821fccad709a8e3a7185
+https://github.com/nilaoda/N_m3u8DL-RE/releases/download/v0.6.0-beta/N_m3u8DL-RE_v0.6.0-beta_win-x64_20260629.zip sha256:3825fd42ee502f98a9378f6fdddb2f7822709f521806214f466db6935c950f1a
+https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-12-15-12-47/ffmpeg-n8.1.4-24-ge1b5b997de-win64-lgpl-shared-8.1.zip sha256:6684797693953d52ce21d7a52e5a20233bcdd9e5fd9535f5c172ce694c5b4928
+https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp.exe sha256:4ecf269cf8d492df9a1e5c8b52658a2b531bb18cb7739045229707fa3d8c76b6
+https://github.com/electron/electron/releases/download/v45.7.0/electron-v45.7.0-win32-x64.zip sha256:911cf1d9f6f0af55971f53a3e316b5c22706eaba6c54095f976446932c3cfd82
+https://github.com/FFmpeg/FFmpeg/tree/e1b5b997de
+https://github.com/yt-dlp/yt-dlp/tree/2026.12.12
+https://github.com/nilaoda/N_m3u8DL-RE/tree/v0.6.0-beta
+https://github.com/nilaoda/BBDown/releases/download/1.6.3/BBDown_1.6.3_20240814_win-x64.zip sha256:40f1e2af0d4e74df765c6f93d2e931f9bea201d5168d0bc62dc35a54b7e0ec02
+https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-pc-windows-msvc.zip sha256:efdeb5d780faba02b4af2dddaaae6b360c188f97f0e43774df56e0240b7aeade
+
+See references.tsv for the twelve repositories reviewed. Source for the shell and its adapters is in resources/app. BBDown 1.6.3, Deno 2.9.9 and the media tools are separate command-line applications. The yt-dlp Windows distribution contains the EJS scripts. TikTokDownloader, f2, XHS-Downloader, Instaloader and Shaka Player were used for reference only. No runtime from these five projects is included.

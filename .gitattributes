@@ -1,0 +1,7 @@
+resources/app/** -text
+resources/flux.ico -text
+notices/** -text
+LICENSE -text
+*.md text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf

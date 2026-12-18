@@ -1,0 +1,22 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; frame-src 'none'; base-uri 'none'"><title>Fluxer 2.0.3 · 视频下载</title><link rel="stylesheet" href="style.css"></head>
+<body><header><div class="logo"><img src="icon.png">Fluxer <b>2.0.3</b></div><nav><button id="discover" class="sel">资源发现</button><button id="queue">下载队列 <b id="count">0</b></button><button id="past">下载历史 <b id="pastcount">0</b></button><button id="guide">格式与协议</button></nav><button id="open" class="plain">打开下载目录 ↗</button></header>
+<main><div class="box"><div class="input"><i>↗</i><textarea rows="2" id="link" spellcheck="false" placeholder="粘贴视频链接或分享文案，可一次输入多个链接"></textarea><button id="paste" class="plain">粘贴</button></div><button id="probe">解析信息</button><button id="scan">打开网页</button><button id="direct" class="primary">＋ 加入队列</button></div>
+<div class="options"><label>画质偏好 <select id="quality"><option value="best">最高画质</option><option value="2160">优先 4K</option><option value="1080">优先 1080p</option><option value="720">优先 720p</option><option value="audio">提取 MP3</option></select></label><span class="sep"></span><label><input id="subs" type="checkbox"> 中英字幕</label><label><input type="checkbox" id="cover"> 封面</label><span class="sep"></span><span id="path"></span><button class="plain" id="folder">更改</button></div>
+<div id="analysis" hidden><button class="plain" id="dismiss">关闭</button><strong id="aname"></strong><div id="specs"></div></div><section id="find"><div class="viewer"><div class="toolbar"><span class="dot"></span><span id="address">网页预览</span><button id="current" class="plain" title="仅保存当前播放的原始视频，不转码" hidden>保存当前视频</button><button id="reset" class="plain" hidden>关闭网页</button><button id="reload" class="plain" hidden>重新加载</button></div>
+<div id="screen"><div id="welcome"><svg width="156" height="90" viewBox="0 0 156 90" fill="none" stroke="currentColor" stroke-width="2"><rect x="42" y="8" width="91" height="60" rx="10" transform="rotate(10 42 8)" fill="#c8e6dd"/><rect x="20" y="23" width="94" height="59" rx="10" fill="white"/><path d="M60 40L79 52L60 64Z" fill="currentColor"/><path d="M131 9h17m-8-8v17M4 38h10M9 33v10"/></svg><h2>粘贴链接，选择下载方式</h2><p>「解析信息」查看首条的画质和字幕，「加入队列」批量下载。<br>如需识别网页中的多个媒体，请打开网页并播放。</p></div></div></div>
+<aside><div class="toolbar">媒体资源 <b id="total">0</b><button id="clear" class="plain">清空</button></div><div id="hits"></div></aside></section>
+<section id="tasks" hidden><div class="toolbar">本次队列<span id="summary"></span></div><div id="jobs"></div></section>
+<section id="archive" hidden>
+<div class="histtools"><strong>下载历史</strong><input type="search" id="searchHistory" placeholder="搜索文件名或平台" aria-label="搜索下载历史"><select id="histtype" aria-label="文件类型"><option>全部</option><option>视频</option><option>音频</option><option>文件缺失</option></select><button id="scanHistory" title="重新查找当前下载目录中带 Fluxer 编号的文件">扫描下载目录</button><button id="importFiles" class="primary">导入文件</button></div>
+<div id="histinfo"></div><div id="records"></div>
+<div class="histpages"><span>仅保存在本机 · 移除记录不会删除文件</span><button class="plain" id="prev">上一页</button><span id="pageno"></span><button class="plain" id="next">下一页</button></div></section>
+<section id="docs"  hidden>
+<h2>格式与协议</h2><p>视频类型、传输方式和封装格式分别决定怎样发现、下载和保存内容。</p>
+<div class="grid">
+<article><b>01</b><h3>单文件 · HTTP / HTTPS</h3>常见 MP4、WebM、MOV 和音频直链。Range 是按字节分段请求，支持情况由服务器决定。直链没有额外清晰度可供切换。</article>
+<article><b>02</b><h3>清单 · HLS / DASH / ISM</h3>M3U8 引用 TS 或 fMP4，MPD 常将音频和视频分开。ISM 交给分片引擎尝试。单个 M4S 通常不是完整作品。</article>
+<article><b>03</b><h3>网站 · 视频与短片</h3>支持从分享文案提取链接。YouTube 使用 yt-dlp 与 Deno，B 站最高画质单 P 优先 BBDown。其他网站按解析器实际结果处理。</article>
+<article><b>04</b><h3>浏览器 · MSE / Blob</h3>Blob 是浏览器内部引用。请在「资源发现」中播放视频，查看识别出的底层请求。网页登录状态不会传给外部下载引擎。</article>
+<article><b>05</b><h3>轨道 · 编码与封装</h3>H.264、HEVC、AV1、VP9 是视频编码，AAC、Opus 是音频编码。MP4 和 WebM 是容器。中英字幕和封面仅在来源提供时保存。</article>
+<article><b>06</b><h3>限制 · 保护与实时媒体</h3>不提供直播录制、DRM 解密或订阅影视导出。只检查部分清单保护标记。Netflix、Disney+ 等请使用官方播放或离线功能。</article>
+</div></section><footer><span id="status" role="status">就绪</span><span>仅下载获授权的媒体 · 已完成的记录保存在本机</span></footer></main><script src="renderer.js"></script></body></html>
